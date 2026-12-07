@@ -16,7 +16,7 @@
   "djylb/nps": "v0.35.8",
   "djylb/npsclient": "v1.4.7",
   "rustdesk/rustdesk-server": "1.1.16",
-  "rustdesk/rustdesk": "1.5.3",
+  "rustdesk/rustdesk": "1.5.4",
   "pvqogw/TVBoxOSC": "20261111-1518",
   "micahmo/WgServerforWindows": "v2.1.5",
   "gotify/server": "v3.2.0",
